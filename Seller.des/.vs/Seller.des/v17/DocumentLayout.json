@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\prath\\source\\repos\\Seller.des\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\sellerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\sellerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\neworderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\neworderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\neworderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\neworderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\distributor interaction.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\distributor interaction.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\distributor interaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\distributor interaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|c:\\users\\prath\\source\\repos\\seller.des\\seller.des\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC70B793-FFE3-43C4-AD69-E2B1C7037FA1}|Seller.des\\Seller.des.csproj|solutionrelative:seller.des\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SellerApiService.cs",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\SellerApiService.cs",
+              "RelativeDocumentMoniker": "Seller.des\\SellerApiService.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\SellerApiService.cs",
+              "RelativeToolTip": "Seller.des\\SellerApiService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwFIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T15:13:02.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Distributor Interaction.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Distributor Interaction.Designer.cs",
+              "RelativeDocumentMoniker": "Seller.des\\Distributor Interaction.Designer.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Distributor Interaction.Designer.cs",
+              "RelativeToolTip": "Seller.des\\Distributor Interaction.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T14:58:15.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Program.cs",
+              "RelativeDocumentMoniker": "Seller.des\\Program.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Program.cs",
+              "RelativeToolTip": "Seller.des\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T14:57:52.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NewOrderForm.cs",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\NewOrderForm.cs",
+              "RelativeDocumentMoniker": "Seller.des\\NewOrderForm.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\NewOrderForm.cs",
+              "RelativeToolTip": "Seller.des\\NewOrderForm.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAvwEcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T14:37:50.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewOrderForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\NewOrderForm.cs",
+              "RelativeDocumentMoniker": "Seller.des\\NewOrderForm.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\NewOrderForm.cs [Design]",
+              "RelativeToolTip": "Seller.des\\NewOrderForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T14:37:47.797Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Distributor Interaction.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Distributor Interaction.cs",
+              "RelativeDocumentMoniker": "Seller.des\\Distributor Interaction.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Distributor Interaction.cs [Design]",
+              "RelativeToolTip": "Seller.des\\Distributor Interaction.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T14:37:39.451Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Form1.cs",
+              "RelativeDocumentMoniker": "Seller.des\\Form1.cs",
+              "ToolTip": "C:\\Users\\prath\\source\\repos\\Seller.des\\Seller.des\\Form1.cs [Design]",
+              "RelativeToolTip": "Seller.des\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T14:37:30.807Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
